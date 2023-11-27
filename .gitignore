@@ -38,5 +38,5 @@ yarn-error.log*
 
 
 *.sql
-.env
 poslix.sql
+config.bat
